@@ -1,0 +1,11 @@
+flask>=3.0.0
+flask-socketio>=5.3.6
+flask-cors>=4.0.0
+stable-baselines3>=2.3.0
+gymnasium>=0.29.1
+numpy>=1.26.0
+# Para GPU con CUDA 12.x, instalar con:
+# pip install torch --index-url https://download.pytorch.org/whl/cu121
+# Para CPU solamente:
+# pip install torch
+torch>=2.2.0
