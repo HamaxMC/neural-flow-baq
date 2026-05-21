@@ -110,9 +110,9 @@ chmod +x start.sh
 1. **Dashboard** → Selecciona un algoritmo clásico (Webster, Max-Pressure, Fuzzy...) y lanza la simulación. Verás las colas y tiempos de espera actualizándose en tiempo real.
 
 2. **RL / PPO** → Inicia el entrenamiento PPO. El agente aprende en 3 fases curriculares:
-   - Fase 1: Tráfico ligero (60%) — 80 episodios
-   - Fase 2: Tráfico normal (100%) — 150 episodios
-   - Fase 3: Tráfico alto (120%) — 120 episodios
+   - Fase 1: Tráfico ligero (60%) — 150 episodios
+   - Fase 2: Tráfico normal (100%) — 250 episodios
+   - Fase 3: Tráfico alto (120%) — 200 episodios
      La curva de recompensa se actualiza episodio a episodio.
 
 3. **Comparar** → Ejecuta múltiples algoritmos secuencialmente y compara sus métricas con gráficas de barras y radar.
